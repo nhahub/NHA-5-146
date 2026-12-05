@@ -46,6 +46,7 @@ It is built on four and a half years of real daily sales (3 million rows) from C
 | System analysis and design | [System Analysis & Design](docs/final/StockWise_AI_System_Analysis_and_Design.pdf) |
 | Final report and user manual | [Final Report & User Manual](docs/final/StockWise_AI_Final_Report_and_User_Manual.pdf) |
 | Infographic | [StockWise_AI_Infographic.png](docs/final/StockWise_AI_Infographic.png) |
+| Final presentation | [StockWise AI Presentation](docs/final/StockWise_AI_Presentation.pdf) |
 
 ### The dashboard
 
