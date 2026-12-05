@@ -1,0 +1,26 @@
+# Exact versions, so everyone on the team gets the same results (requirement NFR-02).
+# Install with:  pip install -r requirements.txt
+
+# Data
+pandas==3.1.1
+numpy==2.5.4
+pyarrow==26.0.1        # reads/writes the cleaned .parquet files (needed by src/prepare_data.py)
+
+# Charts
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Models
+scikit-learn==1.9.1
+xgboost==3.4.1
+
+# Experiment logbook
+mlflow==3.18.0
+
+# Running the notebooks
+ipykernel==7.4.0
+joblib==1.6.0          # saves the best trained model (models/best_model.pkl)
+
+# Dashboard (Level 3)
+streamlit==1.67.0
+altair==6.3.0          # charts in the dashboard (also pinned in deploy/requirements-app.txt)
